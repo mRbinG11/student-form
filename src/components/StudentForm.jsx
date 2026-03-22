@@ -64,7 +64,6 @@ export const StudentForm = () => {
             value={formData.name}
             placeholder="Enter name"
             onChange={handleChange}
-            required
           />
           {errors.name && <p className="err">{errors.name}</p>}
         </label>
@@ -87,7 +86,6 @@ export const StudentForm = () => {
             value={formData.college}
             placeholder="Enter college"
             onChange={handleChange}
-            required
           />
           {errors.college && <p className="err">{errors.college}</p>}
         </label>
@@ -121,7 +119,6 @@ export const StudentForm = () => {
             value={formData.address}
             placeholder="Enter address"
             onChange={handleChange}
-            required
           />
           {errors.address && <p className="err">{errors.address}</p>}
         </label>

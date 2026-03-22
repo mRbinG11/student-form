@@ -29,4 +29,5 @@ input {
 
 .err {
     color: lightcoral;
+    margin: 0;
 }
