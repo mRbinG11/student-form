@@ -92,7 +92,7 @@ export const StudentForm = () => {
         <label htmlFor="email">
           Email
           <input
-            type="email"
+            type="text"
             name="email"
             value={formData.email}
             placeholder="Enter email"
