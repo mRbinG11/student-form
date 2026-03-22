@@ -20,9 +20,9 @@ export const StudentForm = () => {
     if (!formData.address) formErrors.address = "Address is required";
     if (!/^[a-z]+$/.test(formData.username))
       formErrors.username = "Username must be lowercase only";
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email))
+    if (!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(formData.email))
       formErrors.email = "Enter a valid email address";
-    if (!formData.password.length >= 8)
+    if (formData.password.length < 8)
       formErrors.password = "Password must be at least 8 characters";
 
     return formErrors;
